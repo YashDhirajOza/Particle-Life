@@ -1,19 +1,21 @@
-# python-particle-life
+# Particle Life simulation in Python, CPU and GPU
 
+Give 500 dots five colours. Tell each colour which ones it likes and which it avoids. Press start, and something that looks like cells begins to hunt, group and run away.
 
+| Version | How it calculates |
+|---|---|
+| `cpu_version.py` | Plain Python, one pair of particles at a time. Slow and easy to read |
+| `jax_gpu_version.py` | The same rules as matrix operations in JAX, compiled for the GPU |
 
-## Getting started: Installing packages and running virtual environment 
+```bash
+pip install -r requirements.txt
+python cpu_version.py
+```
 
+Compare the two files side by side. It is a clear lesson in why vectorized code wins.
 
+**Credit:** not my original work. I followed [this video tutorial](https://www.youtube.com/watch?v=CYlsadpjyiY).
 
-- ```git clone <repo>```
-- ```cd <repo>```
-- ```pip install virtualenv``` (if you don't already have virtualenv installed)
-- ```virtualenv venv``` to create your new environment (called 'venv' here)
-- ```source venv/bin/activate``` to enter the virtual environment
-- ```pip install -r requirements.txt```  to install the requirements in the current environment
+---
 
-## Video
-[tutorial](https://www.youtube.com/watch?v=CYlsadpjyiY)
-
-
+By [Yash Oza](https://yash-oza.vercel.app), data science student in Ahmedabad. More: [projects](https://yash-oza.vercel.app/projects/) · [GitHub](https://github.com/YashDhirajOza)
